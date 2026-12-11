@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.csv
+*.joblib
+*.zip
+cic2017/
+cidds001/
